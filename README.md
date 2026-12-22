@@ -1,4 +1,4 @@
-﻿# 🏭 Factory Attendance Dashboard (Demo)
+# 🏭 Factory Attendance Dashboard (Demo)
 
 A production-style attendance dashboard that simulates employee time tracking in a manufacturing environment.
 Designed for portfolio demonstration, system design showcase, and interview presentation.
